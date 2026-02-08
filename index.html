@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Vaibhav Podcast</title>
+    <meta
+      name="description"
+      content="The Vaibhav Podcast delivers thoughtful conversations on creativity, leadership, and modern culture."
+    />
+    <meta property="og:title" content="The Vaibhav Podcast" />
+    <meta
+      property="og:description"
+      content="A premium podcast experience featuring bold ideas and soulful stories."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/cover.svg" />
+    <meta property="og:url" content="https://example.com" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="background-gradient" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="logo" href="#hero">The Vaibhav Podcast</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#episodes">Episodes</a>
+          <a href="#newsletter">Newsletter</a>
+          <a href="#footer">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="hero-content glass">
+          <p class="eyebrow">New season available</p>
+          <h1>The Vaibhav Podcast</h1>
+          <p class="subtitle">
+            Premium conversations with creators, visionaries, and leaders shaping tomorrow.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#episodes">Listen to episodes</a>
+            <a class="btn ghost" href="#newsletter">Join the community</a>
+          </div>
+        </div>
+        <div class="hero-art glass">
+          <img
+            src="assets/images/cover.svg"
+            alt="Podcast cover art"
+            loading="lazy"
+            width="520"
+            height="520"
+          />
+          <div class="hero-stats">
+            <div>
+              <span>120K+</span>
+              <p>Monthly listeners</p>
+            </div>
+            <div>
+              <span>4.9</span>
+              <p>Average rating</p>
+            </div>
+            <div>
+              <span>45</span>
+              <p>Episodes</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section reveal">
+        <div class="section-header">
+          <p class="eyebrow">About the show</p>
+          <h2>Where bold ideas meet soulful storytelling</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass">
+            <h3>Curated conversations</h3>
+            <p>
+              Each episode is designed to uncover meaningful insights from founders, artists,
+              and innovators who are redefining what success looks like.
+            </p>
+          </div>
+          <div class="glass">
+            <h3>Meet Vaibhav</h3>
+            <p>
+              Vaibhav is a storyteller and strategist who guides every discussion with warmth,
+              curiosity, and an eye for the next big idea.
+            </p>
+          </div>
+          <div class="glass">
+            <h3>Weekly release cadence</h3>
+            <p>
+              New episodes drop every Thursday with cinematic sound design, deep dives, and
+              practical takeaways for modern life.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="episodes" class="section reveal">
+        <div class="section-header">
+          <p class="eyebrow">Episodes</p>
+          <h2>Listen to the latest journeys</h2>
+        </div>
+        <div class="episodes-grid">
+          <article class="episode glass">
+            <div class="episode-info">
+              <h3>Episode 45 · Designing a life of intention</h3>
+              <p>
+                A masterclass on building aligned routines with award-winning designer Maya Rao.
+              </p>
+            </div>
+            <div class="audio-player" data-episode="45">
+              <audio preload="none">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg" />
+              </audio>
+              <button class="play-btn" type="button" aria-label="Play episode"></button>
+              <div class="progress">
+                <input type="range" value="0" min="0" max="100" step="0.1" />
+                <div class="time">
+                  <span class="current">0:00</span>
+                  <span class="duration">0:00</span>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="episode glass">
+            <div class="episode-info">
+              <h3>Episode 44 · The future of immersive audio</h3>
+              <p>
+                Sound engineer Luca Mattei shares how spatial audio is changing storytelling.
+              </p>
+            </div>
+            <div class="audio-player" data-episode="44">
+              <audio preload="none">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg" />
+              </audio>
+              <button class="play-btn" type="button" aria-label="Play episode"></button>
+              <div class="progress">
+                <input type="range" value="0" min="0" max="100" step="0.1" />
+                <div class="time">
+                  <span class="current">0:00</span>
+                  <span class="duration">0:00</span>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="episode glass">
+            <div class="episode-info">
+              <h3>Episode 43 · Building mindful teams</h3>
+              <p>
+                Leadership coach Renee Li discusses culture, empathy, and sustainable growth.
+              </p>
+            </div>
+            <div class="audio-player" data-episode="43">
+              <audio preload="none">
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg" />
+              </audio>
+              <button class="play-btn" type="button" aria-label="Play episode"></button>
+              <div class="progress">
+                <input type="range" value="0" min="0" max="100" step="0.1" />
+                <div class="time">
+                  <span class="current">0:00</span>
+                  <span class="duration">0:00</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="newsletter" class="section reveal">
+        <div class="newsletter glass">
+          <div>
+            <p class="eyebrow">Newsletter</p>
+            <h2>Get the show notes and behind-the-scenes stories</h2>
+            <p>
+              Subscribe for episode summaries, exclusive insights, and early access to upcoming
+              guests.
+            </p>
+          </div>
+          <form class="newsletter-form" novalidate>
+            <div class="input-group">
+              <label for="email">Email address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+              <span class="error" role="alert" aria-live="polite"></span>
+            </div>
+            <button class="btn primary" type="submit">Subscribe now</button>
+            <p class="form-note">We respect your inbox. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="footer-content glass">
+        <div>
+          <h3>The Vaibhav Podcast</h3>
+          <p>Crafted in Mumbai · Streaming worldwide</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://twitter.com" target="_blank" rel="noreferrer">Twitter</a>
+          <a href="mailto:hello@vaibhavpodcast.com">hello@vaibhavpodcast.com</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
